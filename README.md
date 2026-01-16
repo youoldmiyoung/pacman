@@ -1,24 +1,21 @@
-# PacMan Game
 
-## Overview
-This repository contains a simple implementation of the classic arcade game PacMan using HTML, CSS, and JavaScript. The game features the iconic PacMan character navigating through a maze, eating pellets, and avoiding ghosts.
+## PacMan Game
 
-## Features
-- **PacMan Movement**: Control PacMan's movement using arrow keys or on-screen buttons.
-- **Pellets**: Collect pellets scattered throughout the maze to score points.
-- **Ghosts**: Beware of the ghosts roaming the maze. Colliding with a ghost will cost a life.
-- **Power Pellets**: Eat power pellets to temporarily turn the ghosts blue and earn bonus points by eating them.
-- **Scoreboard**: Track your score, lives remaining, and level progression.
+### Description
 
-## Technologies Used
-- HTML5: Structuring the game layout and interface.
-- CSS3: Styling the game elements for an engaging visual experience.
-- JavaScript: Implementing game logic, character movements, and interactions.
-- Canvas API: Drawing and animating game elements within the HTML canvas.
+This project is a basic recreation of the classic PacMan arcade game built with HTML, CSS, and JavaScript. Players guide PacMan through a maze, collecting pellets while steering clear of roaming ghosts.
 
-## Setup Instructions
-1. Clone the repository: `git clone https://github.com/aka964/PacMan-game-using-html-js`
-2. Open `index.html` in your web browser to start playing the game.
+### Game Features
 
-## Contributions
-Contributions are welcome! Feel free to fork the repository and submit pull requests to propose changes or improvements.
+* **Player Controls:** Move PacMan around the maze using the keyboard arrow keys or on-screen controls.
+* **Pellet Collection:** Earn points by eating pellets placed throughout the maze.
+* **Ghost Enemies:** Ghosts move around the maze and will cause you to lose a life if you run into them.
+* **Power-Ups:** Power pellets allow PacMan to temporarily defeat ghosts for extra points.
+* **Game Stats:** Displays your current score, remaining lives, and progress through levels.
+
+### Tools & Technologies
+
+* **HTML5:** Creates the structure and layout of the game.
+* **CSS3:** Adds visual styling to enhance the game’s appearance.
+* **JavaScript:** Handles gameplay logic, movement, and interactions.
+* **Canvas API:** Used to render and animate the game inside the browser.
